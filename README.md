@@ -2,7 +2,7 @@
 
 A production-grade, **100% local** multi-tenant hybrid Retrieval-Augmented Generation (RAG) engine built with **FastAPI**, **Qdrant**, **FastEmbed** (Dense + BM25 + Cross-Encoder Reranker), **Ollama**, and a **React + TypeScript** inspection console.
 
-Designed to demonstrate real-world **Forward Deployed Engineer (FDE)** architecture: retrieval quality, tenant/ACL isolation, idempotent ingestion, safe abstention, observability, and CI evaluation gates.
+Built around five production RAG pillars: retrieval quality, tenant/ACL isolation, idempotent ingestion, safe abstention, and CI evaluation gates.
 
 ---
 
@@ -21,7 +21,7 @@ FastAPI Backend (:8000)
   └── Ops:       structlog JSON Logs, Prometheus /metrics, /healthz, /readyz
 ```
 
-### Key FDE Design Decisions
+### Key Architecture Decisions
 
 1. **Hybrid Search + Reciprocal Rank Fusion (RRF)**: Dense embeddings capture semantic paraphrasing while BM25 sparse vectors capture exact error codes, identifiers, and acronyms. RRF (`k=60`) merges both without brittle score normalization.
 2. **Pre-Filtered Multi-Tenant ACLs**: `tenant_id` and `acl_groups` are enforced inside Qdrant's `Filter(must=[...])` *before* vector scoring. Post-filtering is avoided to prevent cross-tenant leakage and top-K recall skew.
