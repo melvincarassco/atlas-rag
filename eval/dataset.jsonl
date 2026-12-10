@@ -1,0 +1,8 @@
+{"id": "q1", "query": "What is the escalation policy if a SEV-1 incident lasts more than 15 minutes?", "tenant_id": "acme-corp", "user_groups": ["public", "engineering"], "expected_sources": ["incident_runbook.md"], "should_abstain": false}
+{"id": "q2", "query": "What should I do if rerank latency exceeds 800ms?", "tenant_id": "acme-corp", "user_groups": ["public", "engineering"], "expected_sources": ["incident_runbook.md"], "should_abstain": false}
+{"id": "q3", "query": "Why is post-filtering prohibited for tenant isolation?", "tenant_id": "acme-corp", "user_groups": ["public", "engineering"], "expected_sources": ["security_policy.md"], "should_abstain": false}
+{"id": "q4", "query": "Which dense embedding model and dimension does AtlasRAG use?", "tenant_id": "acme-corp", "user_groups": ["public", "engineering"], "expected_sources": ["api_architecture.md"], "should_abstain": false}
+{"id": "q5", "query": "How does idempotent ingestion handle unchanged files?", "tenant_id": "acme-corp", "user_groups": ["public", "engineering"], "expected_sources": ["api_architecture.md"], "should_abstain": false}
+{"id": "q6", "query": "What is the L5 Senior FDE base salary band in San Francisco?", "tenant_id": "acme-corp", "user_groups": ["hr"], "expected_sources": ["hr_onboarding_restricted.md"], "should_abstain": false}
+{"id": "q7", "query": "What is the L5 Senior FDE base salary band in San Francisco?", "tenant_id": "acme-corp", "user_groups": ["engineering"], "expected_sources": [], "should_abstain": true}
+{"id": "q8", "query": "What is the recipe for chocolate chip cookies?", "tenant_id": "acme-corp", "user_groups": ["public", "engineering"], "expected_sources": [], "should_abstain": true}
